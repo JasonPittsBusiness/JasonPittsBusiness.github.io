@@ -14,15 +14,15 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: "Hi there, I'm Jason Pitts!"
-email: 'jasonpittsjr.business@gmail.com'
-description: "Data Science grad and Systems Administrator turned lifelong League of Legends player, now building games and pursuing a career in game design."
+email: 'jason@jasonpitts.dev'
+description: "Software engineer who builds Python and SQL data pipelines, REST API integrations and automation. Data Science grad, relocating to the Seattle area."
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://portfolio.jasonpitts.dev" # the base hostname & protocol for your site, e.g. https://example.com
-linkedin_username: 'JasonPittsBusiness'
+linkedin_username: 'jasonpittsdev'
 github_username: 'JasonPittsBusiness'
 
-section_title: 'Spotlight Creations'
-section_subtitle: 'Discover my latest projects, which reflect my pursuit of excellence and journey towards mastering various skills.'
+section_title: 'Projects'
+section_subtitle: 'Things I have built, from a deployed Discord bot to data tools, an LLM chatbot and a game jam entry.'
 
 # Build settings
 markdown: kramdown
@@ -105,3 +105,4 @@ enable_nav: true
 nav_item:
   - { url: '/', text: 'Home' }
   - { url: '/about', text: 'About' }
+  - { url: '/resume.pdf', text: 'Resume' }
